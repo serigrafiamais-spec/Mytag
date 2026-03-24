@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-purple: #4c1d6f;
+  --color-brand-dark: #2d1142;
+  --color-brand-accent: #6b21a8;
+}
+
+body {
+  background-color: #1a0b2e;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+.glass-card {
+  background: rgba(76, 29, 111, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-link {
+  @apply w-full py-3 px-4 rounded-full flex items-center justify-center gap-3 transition-all active:scale-95;
+  background-color: #4c1d6f;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-link:hover {
+  background-color: #5d2488;
+}
+
+/* react-colorful custom styles */
+.react-colorful {
+  width: 100% !important;
+  height: 160px !important;
+  border-radius: 8px !important;
+  border: none !important;
+  gap: 12px;
+}
+
+.react-colorful__saturation {
+  border-radius: 8px !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  margin-bottom: 12px !important;
+}
+
+.react-colorful__hue,
+.react-colorful__alpha {
+  height: 12px !important;
+  border-radius: 10px !important;
+  margin-bottom: 12px !important;
+}
+
+.react-colorful__alpha-gradient {
+  border-radius: 10px !important;
+}
+
+.react-colorful__pointer {
+  width: 18px !important;
+  height: 18px !important;
+  border: 2px solid #fff !important;
+  box-shadow: 0 0 4px rgba(0,0,0,0.3) !important;
+  background-color: transparent !important;
+}
+
+.react-colorful__saturation-pointer {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+.checkerboard {
+  background-image: linear-gradient(45deg, #e0e0e0 25%, transparent 25%), 
+                    linear-gradient(-45deg, #e0e0e0 25%, transparent 25%), 
+                    linear-gradient(45deg, transparent 75%, #e0e0e0 75%), 
+                    linear-gradient(-45deg, transparent 75%, #e0e0e0 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 0 4px, 4px -4px, -4px 0px;
+  background-color: #f0f0f0;
+}
